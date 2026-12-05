@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Web Page</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+    </head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#offer">Menu&Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Customer Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>ORKA 3</h1>
+            <p>Welcome to our Fish Shop & Fried Fish Service</p>
+        </section>
+
+        <!-- About Us section -->
+         <section id="about" class="about-section">
+            <div class="container">
+            <h2>About Orka 3</h2> 
+            <p class="about-text">
+                Welcome to Orka 3, a family-owned fish shop dedicated to offering the finest selection of quality frozen seafood and fresh custom fried services. Wheter you are preparing a wholesome meal at home or ordering freshly fried fish for your family, we guarantee exceptional quality and service.
+            </p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Quality Seafood</h3>
+                    <img src="quality-seafood.jpg" alt="Quality Seafood" class="card-img">
+                    <p>Carefully selected frozen fish and seafood kept under ideal conditions</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Freshly Fried</h3>
+                    <img src="fried-seafood.jpg" alt="Freshly Fried" class="card-img">  
+                <p>We fry your chosen fish fresh to order so it is ready for your table.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Family Tradition</h3>
+                    <img src="familybusiness.jpg" alt="Family Tradition" class="card-img">
+                    <p>Built on trust, dedication, and years of services for our local community.</p>
+                </div>
+            </div>
+            </div>
+        </section>
+        
+        <!-- Our Offer(Menu) Section -->
+        <section id="offer" class="offer-section">
+            <div class="container">
+                <h2>Our Offer</h2>
+                <p class="offer-subtitle">Finest selection of frozen seafood and fresh custom frying to order</p>
+                 
+                <div class="menu-wrapper">
+                    <!-- Kolona 1-smrznuta riba -->
+                     <div class="menu-category">
+                        <h3>Frozen Fish&Seafood (per kg)</h3>
+                        <ul class="menu-list">
+                            <li><span>Hake (Oslić)</span><span class="dots"></span><span class="price">5.20€</span></li>
+                            <li><span>Mackerel (Skuša)</span><span class="dots"></span><span class="price">€8.10</span></li>
+                            <li><span>Sprat (Papalina)</span><span class="dots"></span><span class="price">€2.75</span></li>
+                            <li><span>Carp Cutlets (Kotlet šarana)</span><span class="dots"></span><span class="price">€15.40</span></li>
+                            <li><span>Smoked Carp (Dimljeni šaran)</span><span class="dots"></span><span class="price">€22.20</span></li>
+                            <li><span>Sea Bream (Orada)</span><span class="dots"></span><span class="price">€12.80</span></li>
+                            <li><span>Sea Bass (Brancin)</span><span class="dots"></span><span class="price">€12.80</span></li>
+                            <li><span>Pike-Perch (Smuđ)</span><span class="dots"></span><span class="price">€11.50</span></li>
+                            <li><span>Redfish (Škarpina)</span><span class="dots"></span><span class="price">€8.10</span></li>
+                            <li><span>Trout (Pastrmka)</span><span class="dots"></span><span class="price">€9.40</span></li>
+                            <li><span>Hake Fillet (File oslića)</span><span class="dots"></span><span class="price">€8.55</span></li>
+                            <li><span>Pangasius Fillet (File pange)</span><span class="dots"></span><span class="price">€5.50</span></li>
+                            <li><span>Salmon Portions (Komad lososa)</span><span class="dots"></span><span class="price">€7.20</span></li>
+                            <li><span>Salmon Cutlets (Kotlet lososa)</span><span class="dots"></span><span class="price">€10.25</span></li>
+                            <li><span>Fish Fingers (Riblji štapići)</span><span class="dots"></span><span class="price">€4.60</span></li>
+                            <li><span>Squid Rings (Kolutići lignje)</span><span class="dots"></span><span class="price">€6.00</span></li>
+                            <li><span>Seafood Mix (Morski plodovi)</span><span class="dots"></span><span class="price">€11.10</span></li>
+                        </ul>
+                     </div>
+                      <div class="menu-spiral">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                     <!-- Kolona 2-pržena riba -->
+                      <div class="menu-category frying-box">
+                        <h3>Freshly Fried Fish (per kg)</h3>
+                        <p class="frying-desc">
+                            Choose any fish from our frozen selection and we will fry it fresh to golden perfection for your table.
+                        </p>
+
+                        <div class="service-highlight">
+                            <span>Frying Service Fee</span>
+                            <span class="highlight-price">+ €2.50</span>
+                        </div>
+
+                        <h4 class="ready-title">Popular Fried Specialties (per kg)</h4>
+                        <ul class="menu-list">
+                            <li><span>Fried Hake (Prženi oslić)</span><span class="dots"></span><span class="price">€12.00</span></li>
+                            <li><span>Fried Catfish Fillet (Prženi file soma)</span><span class="dots"></span><span class="price">€12.50</span></li>
+                        </ul>
+
+                        <p class="menu-note">
+                            * All prices are per kilogram. Please call ahead to schedule your frying order and confirm daily availability.
+                        </p>
+                      </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2>Gallery</h2>
+                <p class="section-subtitle">A glimpse into our shop and freshly fried delights</p>
+
+                <div class="carousel-wrapper">
+                    <!-- Strelica levo -->
+                    <button class="carousel-btn prev-btn" aria-label="Previous image">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 6C7.5 6 4 12 4 12s3.5 6 8 6c3.2 0 5.8-2.2 7.2-4.3L22 16V8l-2.8 2.3C17.8 8.2 15.2 6 12 6zm-4 5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
+                        </svg>
+                    </button>
+
+                <div class="carousel-viewport">
+                    <div class="carousel-track" id="galleryTrack">
+                        <div class="carousel-slide">
+                            <img src="gallery1.jpeg" alt="Our shop">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery2.jpeg" alt="Our shop">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery3.jpeg" alt="Inside our shop with fresh seafood">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery4.jpeg" alt="Delicious fried fish ready to serve">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery5.jpeg" alt="Freshly fried fish platter">   
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery6.jpeg" alt="Inside our shop">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery7.jpeg" alt="Beautifully arranged seafood display">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery8.jpeg" alt="Close-up of fried fish on a plate">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery9.jpeg" alt="Freshly fried fish being served">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Strelica desno -->
+                 <button class="carousel-btn next-btn" aria-label="Next image">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 6C7.5 6 4 12 4 12s3.5 6 8 6c3.2 0 5.8-2.2 7.2-4.3L22 16V8l-2.8 2.3C17.8 8.2 15.2 6 12 6zm-4 5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
+                    </svg>
+                 </button>
+            </div>
+        </div>
+    </section>
+
+    </main>    
+
+    
+<script>
+    const track=document.getElementById('galleryTrack');
+    const nextBtn=document.querySelector('.next-btn');
+    const prevBtn=document.querySelector('.prev-btn');
+
+    // Klik na strelicu desno pomera traku za jednu sliku
+    nextBtn.addEventListener('click',()=>{
+        const slides=document.querySelectorAll('.carousel-slide');
+        const gap=11.2;
+        const step=slides[0].offsetWidth+gap;
+
+        track.style.transition='transform 0.5s ease-in-out';
+        track.style.transform=`translateX(-${step}px)`;
+
+        setTimeout(()=>{
+            track.appendChild(slides[0]);
+            track.style.transition='none';
+            track.style.transform='translateX(0)';
+        },500);
+    });
+
+    // Klik na stranicu levo
+    prevBtn.addEventListener('click',()=>{
+        const slides=document.querySelectorAll('.carousel-slide');
+        const gap=11.2;
+        const step=slides[0].offsetWidth+gap;
+
+        track.style.transition='none';
+        track.insertBefore(slides[slides.length-1],slides[0]);
+        track.style.transform=`translateX(-${step}px)`;
+
+        requestAnimationFrame(()=>{
+            requestAnimationFrame(()=>{
+                track.style.transition='transform 0.5s ease-in-out';
+                track.style.transform='translateX(0)';
+            });
+    });
+    });
+</script>
+
+
+
+</body>
+
+        
+</html>
