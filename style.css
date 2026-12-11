@@ -128,6 +128,10 @@ nav a:hover{
     .reviews-left, .reviews-right{
         padding: 3.5rem 1.5rem;
     }
+
+    .contact-grid{
+        grid-template-columns: 1fr;
+    }
 }
 
 .about-section h2{
@@ -690,6 +694,217 @@ nav a:hover{
     font-weight: 600;
     min-height: 1.2rem;
     color: #1e3d59;
+}
+
+/*Contact Section*/
+.contact-section{
+    background-color: #ffffff;
+    padding: 1.2rem 2rem 4rem;
+    color: #1e3d59;
+}
+
+.contact-container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact-container h2{
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 4.5rem;
+    text-align: center;
+    margin-bottom: 3.5rem;
+    margin-top: 0;
+}
+
+.contact-grid{
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2.5rem;
+    align-items: stretch;
+}
+
+.contact-map-box {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.map-wrapper {
+    width: 100%;
+    flex: 1;
+    min-height: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+.map-wrapper iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.shop-address{
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1e3d59;
+    margin-top: 0.3rem;
+}
+
+.contact-info-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.8rem;
+}
+
+.info-block h3{
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+    color: #1e3d59;
+}
+
+.info-block p{
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: #4a5568;
+    margin-bottom: 1rem;
+}
+
+.order-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.order-row p {
+    margin: 0;
+    max-width: 62%;
+}
+
+.phone-numbers {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.4rem;
+    white-space: nowrap;
+}
+
+.phone-link {
+    color: #1e3d59;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.phone-numbers{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    white-space: nowrap;
+    gap: 0.35rem;
+}
+
+.phone-link{
+    display: inline-block;
+    color: #1e3d59;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.05rem;
+    transition: color 0.2s ease;
+}
+
+.phone-link:hover{
+    background-color: #3872a4;
+    text-decoration: underline;
+}
+
+.hours-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.hours-list li{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px dashed #cbd5e1;
+}
+
+.hours-list li:last-child{
+    border-bottom: none;
+}
+
+.site-footer{
+    background-color: #1e3d59;
+    color: #ffffff;
+    padding: 1.5rem 0rem 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-content{
+    padding: 0 2.5rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-logo{
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.8rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.footer-brand p{
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.footer-links{
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a{
+    color: #f1f5f9;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover{
+    color: #f5b942;
+}
+
+.footer-bottom{
+    max-width: 1100px;
+    margin: 0.6rem auto 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #cbd5e1;
 }
 
 /* Media query za manje ekrane */
