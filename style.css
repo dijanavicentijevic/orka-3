@@ -62,7 +62,7 @@ nav a:hover{
     font-size: 19rem;
     font-weight:50;
     margin-bottom: 2rem;
-    color:#ffffff
+    color:#ffffff;
     line-height: 1.2;
     width: 95%;
     text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.4);
@@ -89,49 +89,6 @@ nav a:hover{
 .container{
     max-width: 1100px;
     margin: 0 auto;
-}
-
-@media (max-width: 768px){
-    header, nav {
-        flex-direction: column;
-        gap: 0.5rem;
-        padding: 0.8rem 1rem;
-    }
-
-    nav ul{
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 0.8rem;
-    }
-
-    .hero, .hero-section{
-        min-height: 100vh;
-        height: auto;
-        text-align: center;
-        padding:7rem 1.2rem 3rem 1.2rem;
-    }
-
-    .hero h1, .hero-section h1{
-        font-size: 10rem;
-        line-height: 1.2;
-    }
-
-    .hero p, .hero-section p{
-        font-size: 2rem;
-        max-width: 100%;
-    }
-
-    .reviews-split, .reviews-card-grid{
-        grid-template-columns: 1fr;
-    }
-
-    .reviews-left, .reviews-right{
-        padding: 3.5rem 1.5rem;
-    }
-
-    .contact-grid{
-        grid-template-columns: 1fr;
-    }
 }
 
 .about-section h2{
@@ -342,7 +299,7 @@ nav a:hover{
 }
 
 .frying-box h3{
-    border-bottom color: #1e3d59;
+    border-bottom-color: #1e3d59;
     color: #1e3d59;
 }
 
@@ -393,104 +350,6 @@ nav a:hover{
     margin-top: 2rem;
     font-style: italic;
     line-height: 1.6;
-}
-
-@media (max-width: 768px){
-    header, nav{
-        flex-direction: column;
-        gap: 0.8rem;
-        padding: 1rem;
-    }
-
-    .hero h1{
-        font-size: 2rem;
-    }
-
-    .hero p{
-        font-size: 1rem;
-        padding: 0 1rem;
-    }
-
-    .menu-wrapper{
-        flex-direction: column;
-    }
-
-    .menu-category{
-        border-radius: 12px 12px 0 0;
-        border-right: 1px solid rgba(255, 255, 255, 0.2);
-    }
-
-    .frying-box{
-        border-radius: 0 0 12px 12px;
-    }
-
-    .menu-spiral{
-        display: none;
-    }
-
-    .contact-section{
-        padding: 2rem 1.2rem 3rem;
-    }
-
-    .contact-container h2{
-        font-size: 2rem;
-    }
-
-    .contact-grid{
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .map-wrapper{
-        height: 240px;
-        min-height: 240px;
-    }
-
-    .shop-address{
-        flex-wrap: wrap;
-        font-size: 0.9rem;
-    }
-
-    .order-row{
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.8rem;
-    }
-
-    .order-row p{
-        max-width: 100%;
-    }
-
-    .phone-numbers{
-        align-items: flex-start;
-    }
-
-    .footer-content{
-        flex-direction: column;
-        text-align: center;
-        padding: 0 1.2rem 1.2rem;
-    }
-
-    .footer-links{
-        justify-content: center;
-        gap: 1rem;
-    }
-
-    .gallery-section h2, .contact-sectionh2{
-        font-size: 2rem;
-        word-wrap: break-word;
-    }
-
-    .contact-grid{
-        grid-template-columns: 1fr;
-        gap: 2rem;
-    }
-
-    .contact-section{
-        padding: 2rem 1.2rem 3rem;
-        overflow-x: hidden;
-    }
-
 }
 
 /* Gallery (carousel) sekcija */
@@ -996,5 +855,135 @@ nav a:hover{
 @media (max-width: 600px){
     .carousel-slide{
         flex: 0 0 100%; /*1 slika na mobilnom telefonu*/
+    }
+}
+
+@media (max-width: 768px) {
+    header, nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.8rem 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+    }
+
+    /* Prva strana (Hero) */
+    .hero {
+        min-height: 85vh;
+        padding: 4rem 1.2rem;
+    }
+
+    .hero h1 {
+        font-size: 4.5rem;
+        line-height: 1.1;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+        letter-spacing: 1.5px;
+    }
+
+    /* Svi veliki naslovi sekcija (About, Offer, Gallery, Contact) */
+    .about-section h2,
+    .offer-section h2,
+    .gallery-section h2,
+    .contact-container h2 {
+        font-size: 2.3rem;
+        letter-spacing: 2px;
+        word-wrap: break-word;
+    }
+
+    /* Offer jelovnik */
+    .menu-wrapper {
+        flex-direction: column;
+    }
+
+    .menu-category {
+        border-radius: 12px 12px 0 0;
+        border-right: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .frying-box {
+        border-radius: 0 0 12px 12px;
+        padding: 2rem 1.5rem;
+    }
+
+    .menu-spiral {
+        display: none;
+    }
+
+    /* Reviews sekcija */
+    .reviews-split {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-left,
+    .reviews-right {
+        padding: 2.5rem 1.2rem;
+    }
+
+    .reviews-right h3 {
+        font-size: 2.5rem;
+    }
+
+    /* Contact sekcija */
+    .contact-section {
+        padding: 2rem 1.2rem 3rem;
+    }
+
+    .contact-container h2 {
+        margin-bottom: 2rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .map-wrapper {
+        height: 240px;
+        min-height: 240px;
+    }
+
+    .shop-address {
+        flex-wrap: wrap;
+        font-size: 0.9rem;
+    }
+
+    .order-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8rem;
+    }
+
+    .order-row p {
+        max-width: 100%;
+    }
+
+    .phone-numbers {
+        align-items: flex-start;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 0 1.2rem 1.2rem;
+    }
+
+    .footer-links {
+        justify-content: center;
+        gap: 1rem;
     }
 }
