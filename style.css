@@ -446,6 +446,11 @@ nav a:hover{
         min-height: 240px;
     }
 
+    .shop-address{
+        flex-wrap: wrap;
+        font-size: 0.9rem;
+    }
+
     .order-row{
         flex-direction: column;
         align-items: flex-start;
@@ -470,6 +475,22 @@ nav a:hover{
         justify-content: center;
         gap: 1rem;
     }
+
+    .gallery-section h2, .contact-sectionh2{
+        font-size: 2rem;
+        word-wrap: break-word;
+    }
+
+    .contact-grid{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-section{
+        padding: 2rem 1.2rem 3rem;
+        overflow-x: hidden;
+    }
+
 }
 
 /* Gallery (carousel) sekcija */
