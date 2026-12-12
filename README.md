@@ -2,8 +2,8 @@
 
 A responsive, multi-section website created for **Orka 3**, a local family owned fish and seafood shop in Kursumlija, Serbia, offering quality frozen and freshly fried fish prepared to order. 
 
-* **Live Website**:** https//dijanavicentijevic.github.io/orka-3/ **
-* **Project Presentation:** [View Presentation](presentation/presentation.html) *(source:`presentation/presentation.qmd`)**
+* **Live Website**:** https://dijanavicentijevic.github.io/orka-3/ 
+* **Project Presentation:** [View Presentation](presentation/presentation.html) *(source:`presentation/presentation.qmd`) *
 
 ---
 
@@ -30,15 +30,11 @@ A responsive, multi-section website created for **Orka 3**, a local family owned
 
 ## Repository Structure
 
-```text
-├── index.html                    # Main HTML page including JavaScript for gallery carousel & fish rating
-├── styles.css                    # Main stylesheet with responsive media queries
-├── presentation/                 # Separate folder for Reveal.js presentation
-│   ├── presentation.qmd          # Quarto source file
-│   └── presentation.html         # Rendered Reveal.js HTML presentation
-├── LICENSE                       # MIT License
-└── README.md                     # Project documentation
-```
+- `index.html` – main HTML page with JavaScript for the gallery carousel and rating form
+- `styles.css` – stylesheet and responsive rules
+- `presentation/` – folder containing the Reveal.js presentation (`presentation.qmd` and `presentation.html`)
+- `LICENSE` – MIT license
+- `README.md` – project documentation
 
 ---
 
