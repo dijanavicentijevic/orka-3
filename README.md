@@ -2,8 +2,8 @@
 
 A responsive, multi-section website created for **Orka 3**, a local family owned fish and seafood shop in Kursumlija, Serbia, offering quality frozen and freshly fried fish prepared to order. 
 
-* **Live Website**:** https://dijanavicentijevic.github.io/orka-3/ 
-* **Project Presentation:** [View Presentation](presentation/presentation.html) *(source:`presentation/presentation.qmd`) *
+* **Live Website:** [https://dijanavicentijevic.github.io/orka-3/](https://dijanavicentijevic.github.io/orka-3/)
+* **Project Presentation:** [View Presentation](https://dijanavicentijevic.github.io/orka-3/presentation/presentation.html) *(source: `presentation/presentation.qmd`)*
 
 ---
 
